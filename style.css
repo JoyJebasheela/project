@@ -1,0 +1,470 @@
+@import url('https://db.onlinewebfonts.com/c/90a8f57fcc9e4f2e1a3773770692ba95?family=Algerian+W01');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Source Sans Pro', Arial, sans-serif;
+  background:white;
+  color: #111;
+  line-height: 1.6;
+}
+
+/* Header */
+.site-header {
+  background: purple;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 80px;
+  margin-right: 15px;
+  width: auto;
+  object-fit: contain;
+}
+
+.site-title {
+  font-family: 'Algerian W01', serif;
+  font-size: 42px;
+  color: #fff;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.nav-desktop a {
+  margin-left: 28px;
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  font-size: 17px;
+  transition: color 0.3s;
+}
+
+.nav-desktop a:hover {
+  color: #ffcc00;
+}
+
+.nav-desktop a.active {
+  border-bottom: 2px solid #ffcc00;
+  padding-bottom: 3px;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 80px;
+  gap: 40px;
+  background:whitesmoke;
+}
+
+.hero-left {
+  flex: 1;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-left h2 span {
+  font-weight: 700;
+}
+
+.tagline {
+  font-family: "Poppins", sans-serif;
+  font-size: 20px;
+}
+
+.hero-left h2 {
+  font-family: "Georgia", serif;
+  font-size: 48px;
+}
+
+.hero-left .highlight {
+  font-family: 'Algerian W01', serif;
+  font-size: 50px;
+  color: #ffcc00;
+}
+
+.subtext {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 20px;
+}
+
+.hero-right img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Hero Pop Animation */
+.hero-pop {
+  display: block;
+  opacity: 0;
+  transform: translateY(30px) scale(0.8);
+  animation: heroPop 0.8s forwards;
+  margin-bottom: 12px;
+  animation-play-state: paused;
+}
+
+.hero-pop:nth-child(1) {
+  animation-delay: 0.2s;
+}
+
+.hero-pop:nth-child(2) {
+  animation-delay: 0.6s;
+}
+
+.hero-pop:nth-child(3) {
+  animation-delay: 1s;
+}
+
+.hero-pop:nth-child(4) {
+  animation-delay: 1.4s;
+}
+
+@keyframes heroPop {
+  0% {
+    opacity: 0;
+    transform: translateY(30px) scale(0.8);
+  }
+
+  60% {
+    opacity: 1;
+    transform: translateY(-5px) scale(1.05);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Buttons */
+a {
+  text-decoration: none;
+}
+
+.btn {
+  background: #ff6600;
+  color: #fff;
+  font-weight: 600;
+  transition: transform 0.2s, opacity 0.2s;
+  margin-left: 10px;
+  padding: 8px 20px;
+  font-size: 16px;
+  border-radius: 50px;
+  margin-top: 20px;
+  display: inline-block;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* Features */
+.features {
+  background: url('pro image/ko.jpeg') no-repeat center center/cover;
+  padding: 80px 20px;
+  text-align: center;
+  position: relative;
+  color: #fff;
+  /* makes text visible on dark backgrounds */
+}
+
+/* Optional: Add semi-transparent overlay for better readability */
+.features::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  /* adjust opacity */
+  z-index: 0;
+}
+
+.features .container {
+  position: relative;
+  z-index: 1;
+}
+
+.section-title {
+  font-family: "Georgia", serif;
+  font-size: 36px;
+  color: white;
+  margin-bottom: 50px;
+}
+
+.feature-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.card {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 80px;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  font-family: "Georgia", serif;
+  font-size: 22px;
+  color: #111;
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-family: "Source Sans Pro", sans-serif;
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Scroll Pop Animation */
+.scroll-pop {
+  opacity: 0;
+  transform: translateY(50px) scale(0.8);
+  transition: opacity 0.8s ease-out, transform 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.scroll-pop.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Google Algerian alternative (decorative font) */
+@import url('https://fonts.googleapis.com/css2?family=Almendra+SC&display=swap');
+
+.about-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  padding: 60px 8%;
+  background:white;
+  flex-wrap: wrap;
+}
+
+/* LEFT SIDE */
+.about-left {
+  flex: 1;
+  text-align: left;
+  margin-top: -20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  /* 🔼 Moves About Us title upward */
+}
+
+.about-title {
+  font-family: 'Almendra SC', serif;
+  /* Algerian style */
+  font-size: 50px;
+  /* 🔼 Bigger main title */
+  font-weight: bold;
+  color: purple;
+  display:flex;
+  align-items: center;
+  gap: 12px;
+  animation: slideInLeft 1.2s ease-out;
+  margin-bottom: 20px;
+}
+
+.about-heading {
+  font-family: 'Almendra SC', serif;
+  /* Algerian style */
+  font-size: 30px;
+  /* 🔽 Smaller than About Us */
+  color: purple;
+  margin-top: 50px;
+  /* Stagger effect */
+  margin-bottom: 15px;
+  animation: popIn 1.2s ease-out;
+}
+
+.about-title i {
+  font-size: 40px;
+  color: purple;
+  animation: bounce 1.5s infinite;
+}
+.about-image img {
+  width: 100%;
+  max-width: 8000px;     /* reduce width for balance */
+  height: 500px;        /* increase height */
+  object-fit: cover;    /* crop neatly if needed */
+  border-radius: 14px;  /* smooth rectangle edges */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  margin-top: 20px;    /* lift image to match heading */
+}
+
+
+
+/* RIGHT SIDE */
+.about-right {
+  flex: 1.2;
+  text-align: left;
+  max-width: 550px;
+}
+
+.about-right p {
+  font-size: 23px;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 18px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* BUTTON */
+.about-btn {
+  padding: 14px 30px;
+  background: purple;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.about-btn:hover {
+  background: purple;
+  transform: scale(1.05);
+}
+
+/* ANIMATIONS */
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes bounce {
+
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  50% {
+    transform: translateX(10px);
+  }
+
+  /* 👉 Right side move */
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+
+/* Footer */
+.site-footer {
+  background: purple;
+  color: #fff;
+  font-family: 'Source Sans Pro', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 80px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-logo img {
+  height: 190px;
+}
+
+.footer-links h3,
+.footer-contact h3,
+.footer-social h3 {
+  color: #ffcc00;
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 6px;
+}
+
+.footer-links ul li a,
+.footer-contact p,
+.footer-social a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-links ul li a:hover,
+.footer-social a:hover {
+  color: #ffcc00;
+}
+
+.footer-social a {
+  color: #fff;
+  font-size: 24px;
+  margin-right: 15px;
+  transition: color 0.3s;
+}
+
+.footer-social a:hover {
+  color: #ffcc00;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 15px 0;
+  background: purple;
+  font-size: 15px;
+}

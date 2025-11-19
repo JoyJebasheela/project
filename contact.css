@@ -1,0 +1,231 @@
+/* Base + theme (keeps your purple + font vibe) */
+:root{
+  --purple: purple;
+  --purple-dark: purple;
+  --ink: #111;
+  --muted: #666;
+  --card: #fff;
+  --bg: #f9f9f9;
+  --ring: rgba(0,0,0,0.08);
+  --shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Source Sans Pro', Arial, sans-serif;
+  background:white;
+  color: #111;
+  line-height: 1.6;
+}
+
+/* Header */
+.site-header{background:var(--purple); color:#fff; display:flex; align-items:center; justify-content:space-between; padding:14px 28px}
+.logo-container{display:flex; align-items:center; gap:12px}
+.logo{height:60px; width:auto; object-fit:contain}
+.site-title{font-family:'Almendra SC', serif; color:#fff; margin:0; font-size:38px}
+.nav-desktop a{color:#fff; text-decoration:none; margin-left:20px; font-weight:600}
+.nav-desktop a.active{border-bottom:2px solid #ffcc00; padding-bottom:2px}
+.contact-page {
+  background: url("pro image/contac.png") no-repeat center center/cover;
+  padding: 60px 8%; /* merge panniten */
+  color: #fff;
+  position: relative;
+  z-index: 1;
+}
+.contact-page::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.5); /* overlay */
+  z-index: -1;
+}
+
+/* Hero */
+.contact-hero{
+  background: linear-gradient(135deg, var(--purple) 0%, purple 50%, purple 100%);
+  color:#fff; padding:60px 20px; text-align:center;
+}
+.contact-hero-inner{max-width:900px; margin:0 auto}
+.contact-hero h2{font-family:'Almendra SC', serif; font-size:42px; margin:0 0 8px}
+.contact-hero p{opacity:.95; margin:0; font-size:20px}
+
+/* Contact layout */
+.contact-grid{
+  max-width:1500px; margin:0 auto 40px; display:grid; gap:32px;
+  grid-template-columns: 1fr 1.2fr;
+  align-items: stretch;   /* Equal height */
+}
+
+/* Info area (NO boxes) */
+.contact-info{
+  display:grid;
+  gap:16px;
+  align-content:start;
+  padding: 6px 0;
+}
+
+/* Make each entry plain — icon + text, no card background or shadow */
+.info-card{
+  background: transparent;     /* NO card background */
+  box-shadow: none;            /* NO shadow */
+  padding: 6px 0;              /* small vertical spacing */
+  border-radius: 0;
+  border: none;
+  display: block;              /* simple stacked items */
+}
+
+/* Icon inline, subtle background removed (only colored icon) */
+.info-card i{
+  display:inline-block;
+  width:36px;
+  height:36px;
+  line-height:36px;
+  text-align:center;
+  background: transparent;     /* no box behind icon */
+  color:violet;
+  border-radius:6px;
+  margin-right:12px;
+  vertical-align: middle;
+  font-size:20px;
+}
+
+/* Keep title and value inline (phone/email on same line) */
+.info-card > div{
+  display:inline-block;
+  vertical-align: middle;
+}
+.info-card h3{
+  display:inline-block;
+  margin:0;
+  margin-right:8px;
+  font-weight:700;
+  vertical-align: middle;
+  font-size: 20px;
+  margin-bottom: 10px;
+  color:goldenrod;
+}
+.info-card p{
+  display:inline-block;
+  margin:0;
+  font-size:20px;
+  vertical-align: middle;
+  color:white;
+}
+
+/* small note / hours — keep as before */
+.info-note{display:flex; align-items:center; gap:10px; color:violet; padding-left:4px}
+
+/* Form (unchanged) */
+.contact-form{
+  background:var(--card); border-radius:16px; box-shadow:var(--shadow);
+  padding:24px; border:1px solid var(--ring);
+  display:flex; flex-direction:column; /* Stretch properly */
+}
+.form-title{
+  margin:0 0 14px; font-size:22px; color:var(--purple); font-family:'Almendra SC', serif;
+}
+.form-row{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:14px}
+.field{display:flex; flex-direction:column; gap:6px}
+label{font-weight:600; color:#333}
+input, textarea{
+  width:100%; padding:12px 14px; border-radius:10px; border:1px solid #ddd; font-size:15px;
+  outline:none; transition: border-color .2s, box-shadow .2s; background:#fff;
+}
+input:focus, textarea:focus{
+  border-color:var(--purple); box-shadow:0 0 0 4px rgba(128,0,128,.08);
+}
+textarea{
+  resize:vertical;
+  min-height:140px;
+  margin-bottom:20px;   /* Extra gap before button */
+}
+.btn-submit{
+  background:var(--purple); color:#fff; border:none; padding:12px 18px;
+  border-radius:10px; font-weight:700; cursor:pointer; display:inline-flex; align-items:center; gap:8px;
+  transition: transform .15s ease, opacity .2s ease;
+  align-self:flex-start; /* Neat left align */
+}
+.btn-submit:hover{opacity:.92; transform:translateY(-1px)}
+.form-helper{margin-top:10px; color:var(--muted); font-size:14px}
+
+/* Footer */
+.site-footer {
+  background: purple;
+  color: #fff;
+  font-family: 'Source Sans Pro', sans-serif;
+  width:100%;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 80px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-logo img {
+  height: 190px;
+}
+
+.footer-links h3,
+.footer-contact h3,
+.footer-social h3 {
+  color: #ffcc00;
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 6px;
+}
+
+.footer-links ul li a,
+.footer-contact p,
+.footer-social a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-links ul li a:hover,
+.footer-social a:hover {
+  color: #ffcc00;
+}
+
+.footer-social a {
+  color: #fff;
+  font-size: 24px;
+  margin-right: 15px;
+  transition: color 0.3s;
+}
+
+.footer-social a:hover {
+  color: #ffcc00;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 15px 0;
+  background: purple;
+  font-size: 15px;
+}
+
+/* Responsive */
+@media (max-width: 992px){
+  .contact-grid{grid-template-columns:1fr; gap:24px}
+  .form-row{grid-template-columns:1fr}
+  /* make icon + text wrap nicely on small screens */
+  .info-card > div{display:block; margin-top:6px}
+  .info-card h3, .info-card p{display:block}
+  .info-card i{margin-right:10px}
+}

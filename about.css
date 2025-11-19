@@ -1,0 +1,330 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: 'Source Sans Pro', sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+.site-header {
+  background: purple;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.site-header .logo {
+  height: 60px;
+}
+
+.site-title {
+  font-family: 'Almendra SC', serif;
+  font-size: 40px;
+}
+
+.site-header nav {
+  display: flex;
+}
+
+.site-header nav a {
+  margin: 0 12px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.site-header nav a.active,
+.site-header nav a:hover {
+  color: yellow;
+}
+
+/* Hero */
+.about-hero {
+  background: url('https://source.unsplash.com/1600x600/?college,students') no-repeat center center/cover;
+background-color:white;
+
+              
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 60px 20px;
+  color:purple;
+}
+
+.about-hero h1 {
+  font-family: 'Almendra SC', serif;
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.about-hero p {
+  font-size: 20px;
+}
+
+.about-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 180px 80px;
+
+  background: url("pro image/...jpeg") no-repeat center center;
+  background-size: cover;   /* cover added properly */
+  background-blend-mode: overlay;  /* purple + image overlay */
+  
+  color: #fff;
+  font-size: 20px;
+  border-radius: 0px;
+}
+.about-text {
+  max-width: 700px;
+  text-align: center;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+
+.about-text h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color:gold;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+/* Mission & Vision */
+.mission-vision {
+  display: flex;
+  gap: 40px;
+  padding: 100px 100px;
+  min-height: 600px;
+  background:whitesmoke;
+}
+
+.mv-card {
+  flex: 1;
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.mv-card h3 {
+  color: purple;
+  margin-bottom: 15px;
+}
+
+.mv-card:hover {
+  transform: translateY(-8px);
+}
+
+/* Why Choose */
+.why-choose {
+  background:url("pro image/ko.jpeg") no-repeat center center/cover;
+  background-position: center;
+  padding: 60px 8%; /* merge panniten */
+  text-align: center;
+  color:purple;
+  position: relative;
+  z-index: 1;
+}
+.why-choose h2 {
+  color: white;  /* unga choice color kudunga */
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+
+.choose-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.choose-card {
+  background: #f9f9f9;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.choose-card i {
+  font-size: 30px;
+  color:purple;
+  margin-bottom: 15px;
+}
+
+.choose-card:hover {
+  transform: translateY(-10px);
+}
+
+/* CTA */
+.cta {
+  background-color: white;  
+  color:purple;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 80px 40px;
+}
+
+.btn-cta {
+  display: inline-block;
+  background:purple;
+  color:white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.btn-cta:hover {
+  background: yellow;
+  color: purple;
+}
+
+/* Footer */
+.site-footer {
+  background: purple;
+  color: #fff;
+  font-family: 'Source Sans Pro', sans-serif;
+  width: 100%;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 80px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-logo img {
+  height: 150px;
+}
+
+.footer-links h3,
+.footer-contact h3,
+.footer-social h3 {
+  color: #ffcc00;
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 6px;
+}
+
+.footer-links ul li a,
+.footer-contact p,
+.footer-social a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+.footer-links ul li a:hover,
+.footer-social a:hover {
+  color: #ffcc00;
+}
+
+.footer-social a {
+  font-size: 24px;
+  margin-right: 15px;
+  transition: color 0.3s;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 15px 0;
+  background: purple;
+  font-size: 15px;
+}
+
+/* Scroll Animations */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.slide-left {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.slide-left.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.slide-right {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.slide-right.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.zoom-in {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.zoom-in.show {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .about-section {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .mission-vision {
+    flex-direction: column;
+    padding: 40px 20px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
